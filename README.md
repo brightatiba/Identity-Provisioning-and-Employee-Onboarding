@@ -167,31 +167,31 @@ The following validation activities were performed before closing onboarding req
 
 ### Jira Onboarding Request
 
-![Jira Onboarding](Project-Evidence/Jira.png)
+![Jira Onboarding](Project-Evidence/)
 
 ### Zoho Email Provisioning
 
-![Zoho Mail](Project-Evidence/Zoho.png)
+![Zoho Mail](Project-Evidence/)
 
 ### Microsoft Entra ID Provisioning
 
-![Entra ID](Project-Evidence/EntraID.png)
+![Entra ID](Project-Evidence/)
 
 ### Microsoft Defender Access Assignment
 
-![Defender](Project-Evidence/Defender.png)
+![Defender](Project-Evidence/)
 
 ### Microsoft Sentinel Access Assignment
 
-![Sentinel](Project-Evidence/Sentinel.png)
+![Sentinel](Project-Evidence/)
 
 ### Qualys User Provisioning
 
-![Qualys](Project-Evidence/Qualys.png)
+![Qualys](Project-Evidence/)
 
 ### Action1 User Provisioning
 
-![Action1](Project-Evidence/Action1.png)
+![Action1](Project-Evidence/)
 
 ## 11. Repository Structure
 
